@@ -1,3 +1,4 @@
+
 import { NavLink } from 'react-router-dom';
 
 function Navbar() {
@@ -19,7 +20,11 @@ function Navbar() {
       height: '64px',
       backgroundColor: '#2d3748',
     }}>
-      <NavLink to="/" style={{ color: 'white', fontSize: '1.3rem', fontWeight: 'bold' }}>
+      <NavLink
+        to="/"
+        end
+        style={{ color: 'white', fontSize: '1.3rem', fontWeight: 'bold' }}
+      >
         ReactRouter
       </NavLink>
 
@@ -28,6 +33,7 @@ function Navbar() {
         <NavLink to="/products" style={linkStyle}>Produk</NavLink>
         <NavLink to="/about" style={linkStyle}>About</NavLink>
         <NavLink to="/contact" style={linkStyle}>Contact</NavLink>
+        <NavLink to="/users" style={linkStyle}>Users</NavLink>
       </div>
     </nav>
   );
